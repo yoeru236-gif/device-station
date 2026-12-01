@@ -1,3 +1,4 @@
-// 空欄のときは架空データによるローカル試用モード。
-// クラウド接続は院内承認後に設定すること。service_roleキーは禁止。
-window.DEVICE_CONFIG = { supabaseUrl: '', publishableKey: '' };
+window.DEVICE_CONFIG = {
+  supabaseUrl: 'https://bpzhxdyigrxehtqdvepl.supabase.co',
+  publishableKey: 'sb_publishable_1JEsasB6J8zvmeXOwJ_ALA_J0-PlftM'
+};
